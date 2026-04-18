@@ -77,4 +77,3 @@ load_contacts()
 update_listbox()
 
 root.mainloop()
-
